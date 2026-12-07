@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Downloaded market data (re-created by `python -m src.run`)
+data/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
